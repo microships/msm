@@ -14,11 +14,15 @@ Start with [three empty areas](examples/blank.msn) or copy the [fully wired exam
 mus vet examples/*.msn
 mus static examples/availability.msn --engine 2.1.0 --theme inherited -o msd/assets/availability.svg
 mus static examples/entry-core-exit.msn --engine 2.1.0 --theme inherited -o msd/assets/entry-core-exit.svg
-msd dist
+make dist
 msd pdf --hide-ui -o msd/dist/msm.pdf
 ~~~
 
 MUS checks MSN syntax and schematic rules. Use the review in section 5 of the paper to evaluate the structure. The paper embeds all three examples for offline reading. Keep the fenced blocks in sections 4.1 and 6.2 in sync with their sources. HTML and PDF build outputs stay under `msd/dist/`.
+
+## Reference index
+
+[Open the GitHub references](msd/index.toml). Run `make dist` to build `msd/dist/index.html` and `msd/dist/index.toml` together. The source index on `main` supports discovery. Resolve stable Git tags for the actual reading list or use the edition required by the component. See the [developer guide](https://github.com/microships/agents/blob/main/developer.md).
 
 ## License
 

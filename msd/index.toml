@@ -1,0 +1,33 @@
+format = 1
+
+[document]
+key = "msm"
+title = "Microship Structural Model"
+edition = "0.1.0"
+phase = "Design"
+source = "msd/intro.md"
+github = "https://github.com/microships/msm"
+
+[references.msp]
+title = "Microship Protocol"
+topic = "Engineering bridge, Design, Assembly and Distribution"
+github = "https://github.com/microships/msp"
+index = "https://github.com/microships/msp/blob/main/sigil/index.toml"
+selection = "latest-stable"
+
+[references.msn]
+title = "Microship Schematic Notation"
+topic = "Nodes, I/O pins, traces, packets, walks and flows"
+github = "https://github.com/microships/msn"
+index = "https://github.com/microships/msn/blob/main/msd/index.toml"
+selection = "latest-stable"
+
+[references.msa]
+title = "Microship Assembly"
+topic = "Ports, adapters, plugs, environment selection, startup, metrics and packing"
+github = "https://github.com/microships/msa"
+index = "https://github.com/microships/msa/blob/main/msd/index.toml"
+selection = "latest-stable"
+
+[tools.mus]
+github = "https://github.com/microships/mus"
