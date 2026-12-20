@@ -1,0 +1,211 @@
+msn "2.1.0"
+
+// Replace the operation and dependency names with your public port keys.
+ship orders {
+  shape: [3, 1]
+
+  input createOrder { sub: "createOrder" }
+  input getOrder { sub: "getOrder" }
+  input watchOrder { sub: "watchOrder" }
+  input paymentCaptured { sub: "paymentCaptured" }
+
+  output orderStore { sub: "orderStore" }
+  output orderCache { sub: "orderCache" }
+  output fulfillmentJobs { sub: "fulfillmentJobs" }
+  output taxService { sub: "taxService" }
+  output stockService { sub: "stockService" }
+  output liveFeed { sub: "liveFeed" }
+  output orderEvents { sub: "orderEvents" }
+
+  area ENTRY {
+    space: local
+    at: [0, 0] shape: [1, 4] scale: expand
+
+    pin createOrder { side: west offset: 125 }
+    pin toCreateOrder { side: east offset: 125 }
+    c httpHandler {
+      at: [0, 0] kind: handler label: "API" sub: "HTTP · POST /orders"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    createOrder -> httpHandler.receive
+    httpHandler.send -> toCreateOrder
+
+    pin getOrder { side: west offset: 375 }
+    pin toGetOrder { side: east offset: 375 }
+    c grpcHandler {
+      at: [0, 1] kind: handler label: "RPC" sub: "gRPC · GetOrder"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    getOrder -> grpcHandler.receive
+    grpcHandler.send -> toGetOrder
+
+    pin watchOrder { side: west offset: 625 }
+    pin toWatchOrder { side: east offset: 625 }
+    c socketHandler {
+      at: [0, 2] kind: handler label: "WS" sub: "WebSocket · Watch"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    watchOrder -> socketHandler.receive
+    socketHandler.send -> toWatchOrder
+
+    pin paymentCaptured { side: west offset: 875 }
+    pin toPaymentCaptured { side: east offset: 875 }
+    c paymentConsumer {
+      at: [0, 3] kind: handler label: "EVT" sub: "Event consumer"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    paymentCaptured ..> paymentConsumer.receive
+    paymentConsumer.send ..> toPaymentCaptured
+  }
+
+  area CORE {
+    space: local
+    at: [1, 0] shape: [3, 7] scale: expand
+    pin createOrder { side: west offset: 125 }
+    pin getOrder { side: west offset: 375 }
+    pin watchOrder { side: west offset: 625 }
+    pin paymentCaptured { side: west offset: 875 }
+    pin orderStore { side: east offset: 71 }
+    pin orderCache { side: east offset: 214 }
+    pin fulfillmentJobs { side: east offset: 357 }
+    pin taxService { side: east offset: 500 }
+    pin stockService { side: east offset: 643 }
+    pin liveFeed { side: east offset: 786 }
+    pin orderEvents { side: east offset: 929 }
+
+    // One service stands in for all internal circuitry.
+    c circuit {
+      at: [1, 0] span: [1, 7] kind: service label: "APP"
+      pin createOrder { side: west offset: 125 }
+      pin getOrder { side: west offset: 375 }
+      pin watchOrder { side: west offset: 625 }
+      pin paymentCaptured { side: west offset: 875 }
+      pin orderStore { side: east offset: 71 }
+      pin orderCache { side: east offset: 214 }
+      pin fulfillmentJobs { side: east offset: 357 }
+      pin taxService { side: east offset: 500 }
+      pin stockService { side: east offset: 643 }
+      pin liveFeed { side: east offset: 786 }
+      pin orderEvents { side: east offset: 929 }
+    }
+
+    createOrder -> circuit.createOrder
+    getOrder -> circuit.getOrder
+    watchOrder -> circuit.watchOrder
+    paymentCaptured ..> circuit.paymentCaptured
+    circuit.orderStore -> orderStore
+    circuit.orderCache -> orderCache
+    circuit.fulfillmentJobs ..> fulfillmentJobs
+    circuit.taxService -> taxService
+    circuit.stockService -> stockService
+    circuit.liveFeed -> liveFeed
+    circuit.orderEvents ..> orderEvents
+  }
+
+  area EXIT {
+    space: local
+    at: [2, 0] shape: [1, 7] scale: expand
+
+    pin toOrderStore { side: west offset: 71 }
+    pin orderStore { side: east offset: 71 }
+    c sqlAdapter {
+      at: [0, 0] kind: adapter label: "DB" sub: "SQL database"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    toOrderStore -> sqlAdapter.receive
+    sqlAdapter.send -> orderStore
+
+    pin toOrderCache { side: west offset: 214 }
+    pin orderCache { side: east offset: 214 }
+    c cacheAdapter {
+      at: [0, 1] kind: adapter label: "KV" sub: "Cache"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    toOrderCache -> cacheAdapter.receive
+    cacheAdapter.send -> orderCache
+
+    pin toFulfillmentJobs { side: west offset: 357 }
+    pin fulfillmentJobs { side: east offset: 357 }
+    c jobProducer {
+      at: [0, 2] kind: adapter label: "JOB" sub: "Work queue"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    toFulfillmentJobs ..> jobProducer.receive
+    jobProducer.send ..> fulfillmentJobs
+
+    pin toTaxService { side: west offset: 500 }
+    pin taxService { side: east offset: 500 }
+    c taxClient {
+      at: [0, 3] kind: adapter label: "API" sub: "HTTP client"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    toTaxService -> taxClient.receive
+    taxClient.send -> taxService
+
+    pin toStockService { side: west offset: 643 }
+    pin stockService { side: east offset: 643 }
+    c stockClient {
+      at: [0, 4] kind: adapter label: "RPC" sub: "gRPC client"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    toStockService -> stockClient.receive
+    stockClient.send -> stockService
+
+    pin toLiveFeed { side: west offset: 786 }
+    pin liveFeed { side: east offset: 786 }
+    c feedClient {
+      at: [0, 5] kind: adapter label: "WS" sub: "WebSocket client"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    toLiveFeed -> feedClient.receive
+    feedClient.send -> liveFeed
+
+    pin toOrderEvents { side: west offset: 929 }
+    pin orderEvents { side: east offset: 929 }
+    c orderPublisher {
+      at: [0, 6] kind: adapter label: "EVT" sub: "Event publisher"
+      pin receive { side: west offset: 500 }
+      pin send { side: east offset: 500 }
+    }
+    toOrderEvents ..> orderPublisher.receive
+    orderPublisher.send ..> orderEvents
+  }
+
+  // Public inputs to Entry.
+  createOrder -> ENTRY.createOrder
+  getOrder -> ENTRY.getOrder
+  watchOrder -> ENTRY.watchOrder
+  paymentCaptured ..> ENTRY.paymentCaptured
+
+  // Area handoffs.
+  ENTRY.toCreateOrder -> CORE.createOrder
+  ENTRY.toGetOrder -> CORE.getOrder
+  ENTRY.toWatchOrder -> CORE.watchOrder
+  ENTRY.toPaymentCaptured ..> CORE.paymentCaptured
+  CORE.orderStore -> EXIT.toOrderStore
+  CORE.orderCache -> EXIT.toOrderCache
+  CORE.fulfillmentJobs ..> EXIT.toFulfillmentJobs
+  CORE.taxService -> EXIT.toTaxService
+  CORE.stockService -> EXIT.toStockService
+  CORE.liveFeed -> EXIT.toLiveFeed
+  CORE.orderEvents ..> EXIT.toOrderEvents
+
+  // Exit to public outputs.
+  EXIT.orderStore -> orderStore
+  EXIT.orderCache -> orderCache
+  EXIT.fulfillmentJobs ..> fulfillmentJobs
+  EXIT.taxService -> taxService
+  EXIT.stockService -> stockService
+  EXIT.liveFeed -> liveFeed
+  EXIT.orderEvents ..> orderEvents
+}

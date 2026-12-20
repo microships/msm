@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 185" width="770" height="185" role="img" aria-labelledby="link-title link-desc" style="display:block;margin:auto;max-width:100%;height:auto">
+  <title id="link-title">Two connections share one entry</title>
+  <desc id="link-desc">The web and mobile clients both call availability. Calendar has one entry and one exit, two incoming connections and one outgoing connection.</desc>
+  <defs>
+    <marker id="link-tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4 0 8Z" fill="var(--accent,#975027)"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-opacity=".6">
+    <rect x="16" y="15" width="115" height="57" rx="5"/>
+    <rect x="16" y="111" width="115" height="57" rx="5"/>
+    <rect x="637" y="63" width="118" height="57" rx="5"/>
+    <rect x="272" y="43" width="197" height="98" rx="8" stroke="var(--accent,#975027)" fill="var(--accent,#975027)" fill-opacity=".08"/>
+  </g>
+  <g fill="none" stroke="var(--accent,#975027)" stroke-width="2.4" marker-end="url(#link-tip)">
+    <path d="M131 43H211L266 89"/><path d="M131 139H211L266 95"/><path d="M469 92H630"/>
+  </g>
+  <g fill="var(--accent,#975027)">
+    <circle cx="131" cy="43" r="5"/><circle cx="131" cy="139" r="5"/>
+    <circle cx="272" cy="92" r="7"/><circle cx="469" cy="92" r="7"/><circle cx="637" cy="92" r="5"/>
+  </g>
+  <g fill="currentColor" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle">
+    <text x="73" y="49">Web</text><text x="73" y="145">Mobile</text><text x="696" y="98">Storage</text>
+    <text x="370" y="99" font-size="21" font-weight="650">Calendar</text>
+    <g font-family="monospace" font-size="15">
+      <text x="272" y="29">availability</text><text x="554" y="74">availabilityReader</text>
+      <text x="370" y="170">1 entry · 1 exit</text>
+    </g>
+  </g>
+</svg>

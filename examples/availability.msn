@@ -1,0 +1,59 @@
+msn "2.1.0"
+ship calendar {
+  shape: [3, 1]
+  input availability
+  output availabilityReader
+
+  area ENTRY {
+    space: local
+    at: [0, 0] shape: [1, 1] scale: expand
+    pin accept { side: west offset: 500 }
+    pin query { side: east offset: 500 }
+    c handle {
+      at: [0, 0] kind: handler
+      pin receive { side: west offset: 500 }
+      pin ask { side: east offset: 500 }
+    }
+    accept -> handle.receive
+    handle.ask -> query
+  }
+
+  area CORE {
+    space: local
+    at: [1, 0] shape: [2, 1] scale: expand
+    pin query { side: west offset: 500 }
+    pin read { side: east offset: 500 }
+    c findGaps {
+      at: [0, 0] kind: service
+      pin search { side: west offset: 500 }
+      pin load { side: east offset: 500 }
+    }
+    i reader {
+      at: [1, 0] kind: repository port: out
+      pin request { side: west offset: 500 }
+      pin fetch { side: east offset: 500 }
+    }
+    query -> findGaps.search
+    findGaps.load -> reader.request
+    reader.fetch -> read
+  }
+
+  area EXIT {
+    space: local
+    at: [2, 0] shape: [1, 1] scale: expand
+    pin read { side: west offset: 500 }
+    pin lookup { side: east offset: 500 }
+    c snapshot {
+      at: [0, 0] kind: adapter
+      pin fetch { side: west offset: 500 }
+      pin select { side: east offset: 500 }
+    }
+    read -> snapshot.fetch
+    snapshot.select -> lookup
+  }
+
+  availability -> ENTRY.accept
+  ENTRY.query -> CORE.query
+  CORE.read -> EXIT.read
+  EXIT.lookup -> availabilityReader
+}

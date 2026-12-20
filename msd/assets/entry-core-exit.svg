@@ -1,0 +1,568 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 872" width="872" height="872" role="img" aria-label="orders" data-engine-version="2.1.0" data-routing="rounded" data-board="pcb" style="display:block;margin:auto;max-width:100%;height:auto">
+<title>orders</title>
+<defs>
+<pattern id="msn-dot-matrix" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="0.85" fill="var(--border, currentColor)" fill-opacity="0.45"/></pattern>
+</defs>
+<rect x="0.00" y="0.00" width="872.00" height="872.00" rx="14" fill="var(--background, transparent)" stroke="none"/>
+<rect x="0" y="0" width="872" height="872" rx="14" fill="url(#msn-dot-matrix)" aria-hidden="true"/>
+<g fill="none" stroke="var(--border, currentColor)" aria-hidden="true">
+<rect x="1.5" y="1.5" width="869.0" height="869.0" rx="13" stroke-opacity="0.55" stroke-width="1"/>
+<circle cx="11.0" cy="11.0" r="2.6" stroke="var(--accent, currentColor)" stroke-opacity="0.55" stroke-width="1"/>
+<circle cx="11.0" cy="11.0" r="0.9" fill="var(--accent, currentColor)" fill-opacity="0.7" stroke="none"/>
+<circle cx="861.0" cy="11.0" r="2.6" stroke="var(--accent, currentColor)" stroke-opacity="0.55" stroke-width="1"/>
+<circle cx="861.0" cy="11.0" r="0.9" fill="var(--accent, currentColor)" fill-opacity="0.7" stroke="none"/>
+<circle cx="11.0" cy="861.0" r="2.6" stroke="var(--accent, currentColor)" stroke-opacity="0.55" stroke-width="1"/>
+<circle cx="11.0" cy="861.0" r="0.9" fill="var(--accent, currentColor)" fill-opacity="0.7" stroke="none"/>
+<circle cx="861.0" cy="861.0" r="2.6" stroke="var(--accent, currentColor)" stroke-opacity="0.55" stroke-width="1"/>
+<circle cx="861.0" cy="861.0" r="0.9" fill="var(--accent, currentColor)" fill-opacity="0.7" stroke="none"/>
+</g>
+<g class="msn-grid msn-ship" data-name="orders" data-depth="0" data-shape="3x1" data-path="orders" data-family="ship">
+<rect x="52.00" y="22.00" width="768.00" height="828.00" rx="4" fill="var(--background, transparent)" fill-opacity="0.92" stroke="none"/>
+<rect x="52.00" y="22.00" width="768.00" height="828.00" rx="4" fill="var(--accent, currentColor)" fill-opacity="0.03" stroke="var(--accent, currentColor)" stroke-width="1.8"/>
+<g class="msn-grid" data-name="ENTRY" data-depth="1" data-shape="1x4" data-path="ENTRY" data-family="grid">
+<rect x="102.00" y="68.00" width="140.00" height="754.00" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.025" stroke="var(--accent, currentColor)" stroke-opacity="0.58" stroke-width="1.1"/>
+<g fill="none" stroke="var(--accent, currentColor)" stroke-opacity="0.52" stroke-width="1" aria-hidden="true">
+<path d="M 120.00 279.00 h 104.00"/>
+<path d="M 120.00 454.00 h 104.00"/>
+<path d="M 120.00 629.00 h 104.00"/>
+</g>
+</g>
+<g class="msn-grid" data-name="CORE" data-depth="1" data-shape="3x7" data-path="CORE" data-family="grid">
+<rect x="262.00" y="68.00" width="348.00" height="754.00" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.025" stroke="var(--accent, currentColor)" stroke-opacity="0.58" stroke-width="1.1"/>
+<g fill="none" stroke="var(--accent, currentColor)" stroke-opacity="0.52" stroke-width="1" aria-hidden="true">
+<path d="M 384.00 104.00 v 700.00"/>
+<path d="M 488.00 104.00 v 700.00"/>
+<path d="M 280.00 204.00 h 312.00"/>
+<path d="M 280.00 304.00 h 312.00"/>
+<path d="M 280.00 404.00 h 312.00"/>
+<path d="M 280.00 504.00 h 312.00"/>
+<path d="M 280.00 604.00 h 312.00"/>
+<path d="M 280.00 704.00 h 312.00"/>
+</g>
+</g>
+<g class="msn-grid" data-name="EXIT" data-depth="1" data-shape="1x7" data-path="EXIT" data-family="grid">
+<rect x="630.00" y="68.00" width="140.00" height="754.00" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.025" stroke="var(--accent, currentColor)" stroke-opacity="0.58" stroke-width="1.1"/>
+<g fill="none" stroke="var(--accent, currentColor)" stroke-opacity="0.52" stroke-width="1" aria-hidden="true">
+<path d="M 648.00 204.00 h 104.00"/>
+<path d="M 648.00 304.00 h 104.00"/>
+<path d="M 648.00 404.00 h 104.00"/>
+<path d="M 648.00 504.00 h 104.00"/>
+<path d="M 648.00 604.00 h 104.00"/>
+<path d="M 648.00 704.00 h 104.00"/>
+</g>
+</g>
+</g>
+<g class="msn-trace" data-from="ENTRY.createOrder" data-to="ENTRY.httpHandler.receive" data-kind="-&gt;" data-id="e0" data-state="unspecified">
+<title>ENTRY.createOrder -&gt; ENTRY.httpHandler.receive</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 107.00 162.25 L 124.50 162.25 Q 134.50 162.25 134.50 172.25 L 134.50 182.68 Q 134.50 186.25 138.07 186.25 L 142.00 186.25"/>
+<circle cx="107.00" cy="162.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="142.00,186.25 132.50,190.53 135.16,186.25 132.50,181.97"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.httpHandler.send" data-to="ENTRY.toCreateOrder" data-kind="-&gt;" data-id="e1" data-state="unspecified">
+<title>ENTRY.httpHandler.send -&gt; ENTRY.toCreateOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 202.00 186.25 L 219.50 186.25 Q 229.50 186.25 229.50 176.25 L 229.50 165.82 Q 229.50 162.25 233.07 162.25 L 237.00 162.25"/>
+<circle cx="202.00" cy="186.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="237.00,162.25 227.50,166.53 230.16,162.25 227.50,157.97"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.getOrder" data-to="ENTRY.grpcHandler.receive" data-kind="-&gt;" data-id="e2" data-state="unspecified">
+<title>ENTRY.getOrder -&gt; ENTRY.grpcHandler.receive</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 107.00 350.75 L 129.50 350.75 Q 134.50 350.75 134.50 355.75 L 134.50 357.68 Q 134.50 361.25 138.07 361.25 L 142.00 361.25"/>
+<circle cx="107.00" cy="350.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="142.00,361.25 132.50,365.52 135.16,361.25 132.50,356.98"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.grpcHandler.send" data-to="ENTRY.toGetOrder" data-kind="-&gt;" data-id="e3" data-state="unspecified">
+<title>ENTRY.grpcHandler.send -&gt; ENTRY.toGetOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 202.00 361.25 L 224.50 361.25 Q 229.50 361.25 229.50 356.25 L 229.50 354.32 Q 229.50 350.75 233.07 350.75 L 237.00 350.75"/>
+<circle cx="202.00" cy="361.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="237.00,350.75 227.50,355.02 230.16,350.75 227.50,346.48"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.watchOrder" data-to="ENTRY.socketHandler.receive" data-kind="-&gt;" data-id="e4" data-state="unspecified">
+<title>ENTRY.watchOrder -&gt; ENTRY.socketHandler.receive</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 107.00 539.25 L 133.07 539.25 Q 134.50 539.25 134.50 537.82 L 134.50 537.68 Q 134.50 536.25 135.93 536.25 L 142.00 536.25"/>
+<circle cx="107.00" cy="539.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="142.00,536.25 132.50,540.52 135.16,536.25 132.50,531.98"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.socketHandler.send" data-to="ENTRY.toWatchOrder" data-kind="-&gt;" data-id="e5" data-state="unspecified">
+<title>ENTRY.socketHandler.send -&gt; ENTRY.toWatchOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 202.00 536.25 L 228.07 536.25 Q 229.50 536.25 229.50 537.68 L 229.50 537.82 Q 229.50 539.25 230.93 539.25 L 237.00 539.25"/>
+<circle cx="202.00" cy="536.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="237.00,539.25 227.50,543.52 230.16,539.25 227.50,534.98"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.paymentCaptured" data-to="ENTRY.paymentConsumer.receive" data-kind="..&gt;" data-id="e6" data-state="unspecified">
+<title>ENTRY.paymentCaptured ..&gt; ENTRY.paymentConsumer.receive</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 107.00 727.75 L 126.64 727.75 Q 134.50 727.75 134.50 719.89 L 134.50 714.82 Q 134.50 711.25 138.07 711.25 L 142.00 711.25"/>
+<circle cx="107.00" cy="727.75" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="142.00,711.25 132.50,715.52 135.16,711.25 132.50,706.98"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.paymentConsumer.send" data-to="ENTRY.toPaymentCaptured" data-kind="..&gt;" data-id="e7" data-state="unspecified">
+<title>ENTRY.paymentConsumer.send ..&gt; ENTRY.toPaymentCaptured</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 202.00 711.25 L 221.64 711.25 Q 229.50 711.25 229.50 719.11 L 229.50 724.18 Q 229.50 727.75 233.07 727.75 L 237.00 727.75"/>
+<circle cx="202.00" cy="711.25" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="237.00,727.75 227.50,732.02 230.16,727.75 227.50,723.48"/>
+</g>
+<g class="msn-trace" data-from="CORE.createOrder" data-to="CORE.circuit.createOrder" data-kind="-&gt;" data-id="e8" data-state="unspecified">
+<title>CORE.createOrder -&gt; CORE.circuit.createOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 267.00 162.25 L 391.00 162.25 Q 401.00 162.25 401.00 172.25 L 401.00 427.62 Q 401.00 430.00 403.38 430.00 L 406.00 430.00"/>
+<circle cx="267.00" cy="162.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="406.00,430.00 396.50,434.27 399.16,430.00 396.50,425.73"/>
+</g>
+<g class="msn-trace" data-from="CORE.getOrder" data-to="CORE.circuit.getOrder" data-kind="-&gt;" data-id="e9" data-state="unspecified">
+<title>CORE.getOrder -&gt; CORE.circuit.getOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 267.00 350.75 L 388.50 350.75 Q 398.50 350.75 398.50 360.75 L 398.50 438.93 Q 398.50 442.50 402.07 442.50 L 406.00 442.50"/>
+<circle cx="267.00" cy="350.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="406.00,442.50 396.50,446.77 399.16,442.50 396.50,438.23"/>
+</g>
+<g class="msn-trace" data-from="CORE.watchOrder" data-to="CORE.circuit.watchOrder" data-kind="-&gt;" data-id="e10" data-state="unspecified">
+<title>CORE.watchOrder -&gt; CORE.circuit.watchOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 267.00 539.25 L 388.50 539.25 Q 398.50 539.25 398.50 529.25 L 398.50 458.57 Q 398.50 455.00 402.07 455.00 L 406.00 455.00"/>
+<circle cx="267.00" cy="539.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="406.00,455.00 396.50,459.27 399.16,455.00 396.50,450.73"/>
+</g>
+<g class="msn-trace" data-from="CORE.paymentCaptured" data-to="CORE.circuit.paymentCaptured" data-kind="..&gt;" data-id="e11" data-state="unspecified">
+<title>CORE.paymentCaptured ..&gt; CORE.circuit.paymentCaptured</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 267.00 727.75 L 391.00 727.75 Q 401.00 727.75 401.00 717.75 L 401.00 469.88 Q 401.00 467.50 403.38 467.50 L 406.00 467.50"/>
+<circle cx="267.00" cy="727.75" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="406.00,467.50 396.50,471.77 399.16,467.50 396.50,463.23"/>
+</g>
+<g class="msn-trace" data-from="CORE.circuit.orderStore" data-to="CORE.orderStore" data-kind="-&gt;" data-id="e12" data-state="unspecified">
+<title>CORE.circuit.orderStore -&gt; CORE.orderStore</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 466.00 427.30 L 485.00 427.30 Q 495.00 427.30 495.00 417.30 L 495.00 131.53 Q 495.00 121.53 505.00 121.53 L 598.16 121.53"/>
+<circle cx="466.00" cy="427.30" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="605.00,121.53 595.50,125.81 598.16,121.53 595.50,117.26"/>
+</g>
+<g class="msn-trace" data-from="CORE.circuit.orderCache" data-to="CORE.orderCache" data-kind="-&gt;" data-id="e13" data-state="unspecified">
+<title>CORE.circuit.orderCache -&gt; CORE.orderCache</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 466.00 434.45 L 585.00 434.45 Q 595.00 434.45 595.00 424.45 L 595.00 230.86 Q 595.00 229.36 596.50 229.36 L 598.16 229.36"/>
+<circle cx="466.00" cy="434.45" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="605.00,229.36 595.50,233.63 598.16,229.36 595.50,225.08"/>
+</g>
+<g class="msn-trace" data-from="CORE.circuit.fulfillmentJobs" data-to="CORE.fulfillmentJobs" data-kind="..&gt;" data-id="e14" data-state="unspecified">
+<title>CORE.circuit.fulfillmentJobs ..&gt; CORE.fulfillmentJobs</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 466.00 441.60 L 587.50 441.60 Q 597.50 441.60 597.50 431.60 L 597.50 340.75 Q 597.50 337.18 601.07 337.18 L 605.00 337.18"/>
+<circle cx="466.00" cy="441.60" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="605.00,337.18 595.50,341.45 598.16,337.18 595.50,332.90"/>
+</g>
+<g class="msn-trace" data-from="CORE.circuit.taxService" data-to="CORE.taxService" data-kind="-&gt;" data-id="e15" data-state="unspecified">
+<title>CORE.circuit.taxService -&gt; CORE.taxService</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 466.00 448.75 L 595.71 448.75 Q 597.50 448.75 597.50 446.96 L 597.50 446.79 Q 597.50 445.00 599.29 445.00 L 605.00 445.00"/>
+<circle cx="466.00" cy="448.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="605.00,445.00 595.50,449.27 598.16,445.00 595.50,440.73"/>
+</g>
+<g class="msn-trace" data-from="CORE.circuit.stockService" data-to="CORE.stockService" data-kind="-&gt;" data-id="e16" data-state="unspecified">
+<title>CORE.circuit.stockService -&gt; CORE.stockService</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 466.00 455.90 L 587.50 455.90 Q 597.50 455.90 597.50 465.90 L 597.50 549.25 Q 597.50 552.82 601.07 552.82 L 605.00 552.82"/>
+<circle cx="466.00" cy="455.90" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="605.00,552.82 595.50,557.10 598.16,552.82 595.50,548.55"/>
+</g>
+<g class="msn-trace" data-from="CORE.circuit.liveFeed" data-to="CORE.liveFeed" data-kind="-&gt;" data-id="e17" data-state="unspecified">
+<title>CORE.circuit.liveFeed -&gt; CORE.liveFeed</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 466.00 463.05 L 585.00 463.05 Q 595.00 463.05 595.00 473.05 L 595.00 659.14 Q 595.00 660.64 596.50 660.64 L 598.16 660.64"/>
+<circle cx="466.00" cy="463.05" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="605.00,660.64 595.50,664.92 598.16,660.64 595.50,656.37"/>
+</g>
+<g class="msn-trace" data-from="CORE.circuit.orderEvents" data-to="CORE.orderEvents" data-kind="..&gt;" data-id="e18" data-state="unspecified">
+<title>CORE.circuit.orderEvents ..&gt; CORE.orderEvents</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 466.00 470.20 L 485.00 470.20 Q 495.00 470.20 495.00 480.20 L 495.00 758.47 Q 495.00 768.47 505.00 768.47 L 598.16 768.47"/>
+<circle cx="466.00" cy="470.20" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="605.00,768.47 595.50,772.74 598.16,768.47 595.50,764.19"/>
+</g>
+<g class="msn-trace" data-from="EXIT.toOrderStore" data-to="EXIT.sqlAdapter.receive" data-kind="-&gt;" data-id="e19" data-state="unspecified">
+<title>EXIT.toOrderStore -&gt; EXIT.sqlAdapter.receive</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 635.00 121.53 L 652.50 121.53 Q 662.50 121.53 662.50 131.53 L 662.50 145.18 Q 662.50 148.75 666.07 148.75 L 670.00 148.75"/>
+<circle cx="635.00" cy="121.53" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="670.00,148.75 660.50,153.03 663.16,148.75 660.50,144.47"/>
+</g>
+<g class="msn-trace" data-from="EXIT.sqlAdapter.send" data-to="EXIT.orderStore" data-kind="-&gt;" data-id="e20" data-state="unspecified">
+<title>EXIT.sqlAdapter.send -&gt; EXIT.orderStore</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 730.00 148.75 L 747.50 148.75 Q 757.50 148.75 757.50 138.75 L 757.50 125.11 Q 757.50 121.53 761.07 121.53 L 765.00 121.53"/>
+<circle cx="730.00" cy="148.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="765.00,121.53 755.50,125.81 758.16,121.53 755.50,117.26"/>
+</g>
+<g class="msn-trace" data-from="EXIT.toOrderCache" data-to="EXIT.cacheAdapter.receive" data-kind="-&gt;" data-id="e21" data-state="unspecified">
+<title>EXIT.toOrderCache -&gt; EXIT.cacheAdapter.receive</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 635.00 229.36 L 653.26 229.36 Q 662.50 229.36 662.50 238.59 L 662.50 245.18 Q 662.50 248.75 666.07 248.75 L 670.00 248.75"/>
+<circle cx="635.00" cy="229.36" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="670.00,248.75 660.50,253.03 663.16,248.75 660.50,244.47"/>
+</g>
+<g class="msn-trace" data-from="EXIT.cacheAdapter.send" data-to="EXIT.orderCache" data-kind="-&gt;" data-id="e22" data-state="unspecified">
+<title>EXIT.cacheAdapter.send -&gt; EXIT.orderCache</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 730.00 248.75 L 748.26 248.75 Q 757.50 248.75 757.50 239.51 L 757.50 232.93 Q 757.50 229.36 761.07 229.36 L 765.00 229.36"/>
+<circle cx="730.00" cy="248.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="765.00,229.36 755.50,233.63 758.16,229.36 755.50,225.08"/>
+</g>
+<g class="msn-trace" data-from="EXIT.toFulfillmentJobs" data-to="EXIT.jobProducer.receive" data-kind="..&gt;" data-id="e23" data-state="unspecified">
+<title>EXIT.toFulfillmentJobs ..&gt; EXIT.jobProducer.receive</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 635.00 337.18 L 656.99 337.18 Q 662.50 337.18 662.50 342.69 L 662.50 345.18 Q 662.50 348.75 666.07 348.75 L 670.00 348.75"/>
+<circle cx="635.00" cy="337.18" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="670.00,348.75 660.50,353.02 663.16,348.75 660.50,344.48"/>
+</g>
+<g class="msn-trace" data-from="EXIT.jobProducer.send" data-to="EXIT.fulfillmentJobs" data-kind="..&gt;" data-id="e24" data-state="unspecified">
+<title>EXIT.jobProducer.send ..&gt; EXIT.fulfillmentJobs</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 730.00 348.75 L 751.99 348.75 Q 757.50 348.75 757.50 343.24 L 757.50 340.75 Q 757.50 337.18 761.07 337.18 L 765.00 337.18"/>
+<circle cx="730.00" cy="348.75" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="765.00,337.18 755.50,341.45 758.16,337.18 755.50,332.90"/>
+</g>
+<g class="msn-trace" data-from="EXIT.toTaxService" data-to="EXIT.taxClient.receive" data-kind="-&gt;" data-id="e25" data-state="unspecified">
+<title>EXIT.toTaxService -&gt; EXIT.taxClient.receive</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 635.00 445.00 L 660.71 445.00 Q 662.50 445.00 662.50 446.79 L 662.50 446.96 Q 662.50 448.75 664.29 448.75 L 670.00 448.75"/>
+<circle cx="635.00" cy="445.00" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="670.00,448.75 660.50,453.02 663.16,448.75 660.50,444.48"/>
+</g>
+<g class="msn-trace" data-from="EXIT.taxClient.send" data-to="EXIT.taxService" data-kind="-&gt;" data-id="e26" data-state="unspecified">
+<title>EXIT.taxClient.send -&gt; EXIT.taxService</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 730.00 448.75 L 755.71 448.75 Q 757.50 448.75 757.50 446.96 L 757.50 446.79 Q 757.50 445.00 759.29 445.00 L 765.00 445.00"/>
+<circle cx="730.00" cy="448.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="765.00,445.00 755.50,449.27 758.16,445.00 755.50,440.73"/>
+</g>
+<g class="msn-trace" data-from="EXIT.toStockService" data-to="EXIT.stockClient.receive" data-kind="-&gt;" data-id="e27" data-state="unspecified">
+<title>EXIT.toStockService -&gt; EXIT.stockClient.receive</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 635.00 552.82 L 660.56 552.82 Q 662.50 552.82 662.50 550.88 L 662.50 550.69 Q 662.50 548.75 664.44 548.75 L 670.00 548.75"/>
+<circle cx="635.00" cy="552.82" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="670.00,548.75 660.50,553.02 663.16,548.75 660.50,544.48"/>
+</g>
+<g class="msn-trace" data-from="EXIT.stockClient.send" data-to="EXIT.stockService" data-kind="-&gt;" data-id="e28" data-state="unspecified">
+<title>EXIT.stockClient.send -&gt; EXIT.stockService</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 730.00 548.75 L 755.56 548.75 Q 757.50 548.75 757.50 550.69 L 757.50 550.88 Q 757.50 552.82 759.44 552.82 L 765.00 552.82"/>
+<circle cx="730.00" cy="548.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="765.00,552.82 755.50,557.10 758.16,552.82 755.50,548.55"/>
+</g>
+<g class="msn-trace" data-from="EXIT.toLiveFeed" data-to="EXIT.feedClient.receive" data-kind="-&gt;" data-id="e29" data-state="unspecified">
+<title>EXIT.toLiveFeed -&gt; EXIT.feedClient.receive</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 635.00 660.64 L 656.84 660.64 Q 662.50 660.64 662.50 654.98 L 662.50 652.32 Q 662.50 648.75 666.07 648.75 L 670.00 648.75"/>
+<circle cx="635.00" cy="660.64" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="670.00,648.75 660.50,653.02 663.16,648.75 660.50,644.48"/>
+</g>
+<g class="msn-trace" data-from="EXIT.feedClient.send" data-to="EXIT.liveFeed" data-kind="-&gt;" data-id="e30" data-state="unspecified">
+<title>EXIT.feedClient.send -&gt; EXIT.liveFeed</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 730.00 648.75 L 751.84 648.75 Q 757.50 648.75 757.50 654.41 L 757.50 657.07 Q 757.50 660.64 761.07 660.64 L 765.00 660.64"/>
+<circle cx="730.00" cy="648.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="765.00,660.64 755.50,664.92 758.16,660.64 755.50,656.37"/>
+</g>
+<g class="msn-trace" data-from="EXIT.toOrderEvents" data-to="EXIT.orderPublisher.receive" data-kind="..&gt;" data-id="e31" data-state="unspecified">
+<title>EXIT.toOrderEvents ..&gt; EXIT.orderPublisher.receive</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 635.00 768.47 L 653.11 768.47 Q 662.50 768.47 662.50 759.08 L 662.50 752.32 Q 662.50 748.75 666.07 748.75 L 670.00 748.75"/>
+<circle cx="635.00" cy="768.47" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="670.00,748.75 660.50,753.02 663.16,748.75 660.50,744.48"/>
+</g>
+<g class="msn-trace" data-from="EXIT.orderPublisher.send" data-to="EXIT.orderEvents" data-kind="..&gt;" data-id="e32" data-state="unspecified">
+<title>EXIT.orderPublisher.send ..&gt; EXIT.orderEvents</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 730.00 748.75 L 748.11 748.75 Q 757.50 748.75 757.50 758.14 L 757.50 764.89 Q 757.50 768.47 761.07 768.47 L 765.00 768.47"/>
+<circle cx="730.00" cy="748.75" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="765.00,768.47 755.50,772.74 758.16,768.47 755.50,764.19"/>
+</g>
+<g class="msn-trace" data-from="createOrder" data-to="ENTRY.createOrder" data-kind="-&gt;" data-id="e33" data-state="unspecified">
+<title>createOrder -&gt; ENTRY.createOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 63.00 162.25 L 90.16 162.25"/>
+<circle cx="63.00" cy="162.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="97.00,162.25 87.50,166.53 90.16,162.25 87.50,157.97"/>
+</g>
+<g class="msn-trace" data-from="getOrder" data-to="ENTRY.getOrder" data-kind="-&gt;" data-id="e34" data-state="unspecified">
+<title>getOrder -&gt; ENTRY.getOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 63.00 350.75 L 90.16 350.75"/>
+<circle cx="63.00" cy="350.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="97.00,350.75 87.50,355.02 90.16,350.75 87.50,346.48"/>
+</g>
+<g class="msn-trace" data-from="watchOrder" data-to="ENTRY.watchOrder" data-kind="-&gt;" data-id="e35" data-state="unspecified">
+<title>watchOrder -&gt; ENTRY.watchOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 63.00 539.25 L 90.16 539.25"/>
+<circle cx="63.00" cy="539.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="97.00,539.25 87.50,543.52 90.16,539.25 87.50,534.98"/>
+</g>
+<g class="msn-trace" data-from="paymentCaptured" data-to="ENTRY.paymentCaptured" data-kind="..&gt;" data-id="e36" data-state="unspecified">
+<title>paymentCaptured ..&gt; ENTRY.paymentCaptured</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 63.00 727.75 L 90.16 727.75"/>
+<circle cx="63.00" cy="727.75" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="97.00,727.75 87.50,732.02 90.16,727.75 87.50,723.48"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.toCreateOrder" data-to="CORE.createOrder" data-kind="-&gt;" data-id="e37" data-state="unspecified">
+<title>ENTRY.toCreateOrder -&gt; CORE.createOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 247.00 162.25 L 250.16 162.25"/>
+<circle cx="247.00" cy="162.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="257.00,162.25 247.50,166.53 250.16,162.25 247.50,157.97"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.toGetOrder" data-to="CORE.getOrder" data-kind="-&gt;" data-id="e38" data-state="unspecified">
+<title>ENTRY.toGetOrder -&gt; CORE.getOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 247.00 350.75 L 250.16 350.75"/>
+<circle cx="247.00" cy="350.75" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="257.00,350.75 247.50,355.02 250.16,350.75 247.50,346.48"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.toWatchOrder" data-to="CORE.watchOrder" data-kind="-&gt;" data-id="e39" data-state="unspecified">
+<title>ENTRY.toWatchOrder -&gt; CORE.watchOrder</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 247.00 539.25 L 250.16 539.25"/>
+<circle cx="247.00" cy="539.25" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="257.00,539.25 247.50,543.52 250.16,539.25 247.50,534.98"/>
+</g>
+<g class="msn-trace" data-from="ENTRY.toPaymentCaptured" data-to="CORE.paymentCaptured" data-kind="..&gt;" data-id="e40" data-state="unspecified">
+<title>ENTRY.toPaymentCaptured ..&gt; CORE.paymentCaptured</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 247.00 727.75 L 250.16 727.75"/>
+<circle cx="247.00" cy="727.75" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="257.00,727.75 247.50,732.02 250.16,727.75 247.50,723.48"/>
+</g>
+<g class="msn-trace" data-from="CORE.orderStore" data-to="EXIT.toOrderStore" data-kind="-&gt;" data-id="e41" data-state="unspecified">
+<title>CORE.orderStore -&gt; EXIT.toOrderStore</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 615.00 121.53 L 618.16 121.53"/>
+<circle cx="615.00" cy="121.53" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="625.00,121.53 615.50,125.81 618.16,121.53 615.50,117.26"/>
+</g>
+<g class="msn-trace" data-from="CORE.orderCache" data-to="EXIT.toOrderCache" data-kind="-&gt;" data-id="e42" data-state="unspecified">
+<title>CORE.orderCache -&gt; EXIT.toOrderCache</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 615.00 229.36 L 618.16 229.36"/>
+<circle cx="615.00" cy="229.36" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="625.00,229.36 615.50,233.63 618.16,229.36 615.50,225.08"/>
+</g>
+<g class="msn-trace" data-from="CORE.fulfillmentJobs" data-to="EXIT.toFulfillmentJobs" data-kind="..&gt;" data-id="e43" data-state="unspecified">
+<title>CORE.fulfillmentJobs ..&gt; EXIT.toFulfillmentJobs</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 615.00 337.18 L 618.16 337.18"/>
+<circle cx="615.00" cy="337.18" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="625.00,337.18 615.50,341.45 618.16,337.18 615.50,332.90"/>
+</g>
+<g class="msn-trace" data-from="CORE.taxService" data-to="EXIT.toTaxService" data-kind="-&gt;" data-id="e44" data-state="unspecified">
+<title>CORE.taxService -&gt; EXIT.toTaxService</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 615.00 445.00 L 618.16 445.00"/>
+<circle cx="615.00" cy="445.00" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="625.00,445.00 615.50,449.27 618.16,445.00 615.50,440.73"/>
+</g>
+<g class="msn-trace" data-from="CORE.stockService" data-to="EXIT.toStockService" data-kind="-&gt;" data-id="e45" data-state="unspecified">
+<title>CORE.stockService -&gt; EXIT.toStockService</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 615.00 552.82 L 618.16 552.82"/>
+<circle cx="615.00" cy="552.82" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="625.00,552.82 615.50,557.10 618.16,552.82 615.50,548.55"/>
+</g>
+<g class="msn-trace" data-from="CORE.liveFeed" data-to="EXIT.toLiveFeed" data-kind="-&gt;" data-id="e46" data-state="unspecified">
+<title>CORE.liveFeed -&gt; EXIT.toLiveFeed</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 615.00 660.64 L 618.16 660.64"/>
+<circle cx="615.00" cy="660.64" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="625.00,660.64 615.50,664.92 618.16,660.64 615.50,656.37"/>
+</g>
+<g class="msn-trace" data-from="CORE.orderEvents" data-to="EXIT.toOrderEvents" data-kind="..&gt;" data-id="e47" data-state="unspecified">
+<title>CORE.orderEvents ..&gt; EXIT.toOrderEvents</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 615.00 768.47 L 618.16 768.47"/>
+<circle cx="615.00" cy="768.47" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="625.00,768.47 615.50,772.74 618.16,768.47 615.50,764.19"/>
+</g>
+<g class="msn-trace" data-from="EXIT.orderStore" data-to="orderStore" data-kind="-&gt;" data-id="e48" data-state="unspecified">
+<title>EXIT.orderStore -&gt; orderStore</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 775.00 121.53 L 802.16 121.53"/>
+<circle cx="775.00" cy="121.53" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="809.00,121.53 799.50,125.81 802.16,121.53 799.50,117.26"/>
+</g>
+<g class="msn-trace" data-from="EXIT.orderCache" data-to="orderCache" data-kind="-&gt;" data-id="e49" data-state="unspecified">
+<title>EXIT.orderCache -&gt; orderCache</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 775.00 229.36 L 802.16 229.36"/>
+<circle cx="775.00" cy="229.36" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="809.00,229.36 799.50,233.63 802.16,229.36 799.50,225.08"/>
+</g>
+<g class="msn-trace" data-from="EXIT.fulfillmentJobs" data-to="fulfillmentJobs" data-kind="..&gt;" data-id="e50" data-state="unspecified">
+<title>EXIT.fulfillmentJobs ..&gt; fulfillmentJobs</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 775.00 337.18 L 802.16 337.18"/>
+<circle cx="775.00" cy="337.18" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="809.00,337.18 799.50,341.45 802.16,337.18 799.50,332.90"/>
+</g>
+<g class="msn-trace" data-from="EXIT.taxService" data-to="taxService" data-kind="-&gt;" data-id="e51" data-state="unspecified">
+<title>EXIT.taxService -&gt; taxService</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 775.00 445.00 L 802.16 445.00"/>
+<circle cx="775.00" cy="445.00" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="809.00,445.00 799.50,449.27 802.16,445.00 799.50,440.73"/>
+</g>
+<g class="msn-trace" data-from="EXIT.stockService" data-to="stockService" data-kind="-&gt;" data-id="e52" data-state="unspecified">
+<title>EXIT.stockService -&gt; stockService</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 775.00 552.82 L 802.16 552.82"/>
+<circle cx="775.00" cy="552.82" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="809.00,552.82 799.50,557.10 802.16,552.82 799.50,548.55"/>
+</g>
+<g class="msn-trace" data-from="EXIT.liveFeed" data-to="liveFeed" data-kind="-&gt;" data-id="e53" data-state="unspecified">
+<title>EXIT.liveFeed -&gt; liveFeed</title>
+<path fill="none" stroke="var(--text, currentColor)" stroke-width="1.90" stroke-linejoin="round" d="M 775.00 660.64 L 802.16 660.64"/>
+<circle cx="775.00" cy="660.64" r="2.30" fill="var(--text, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--text, currentColor)" points="809.00,660.64 799.50,664.92 802.16,660.64 799.50,656.37"/>
+</g>
+<g class="msn-trace" data-from="EXIT.orderEvents" data-to="orderEvents" data-kind="..&gt;" data-id="e54" data-state="unspecified">
+<title>EXIT.orderEvents ..&gt; orderEvents</title>
+<path fill="none" stroke="var(--muted, currentColor)" stroke-width="1.90" stroke-linejoin="round" stroke-dasharray="1 6" stroke-linecap="round" d="M 775.00 768.47 L 802.16 768.47"/>
+<circle cx="775.00" cy="768.47" r="2.30" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="1.00"/>
+<polygon fill="var(--muted, currentColor)" points="809.00,768.47 799.50,772.74 802.16,768.47 799.50,764.19"/>
+</g>
+<g class="msn-node" data-name="httpHandler" data-path="ENTRY.httpHandler" data-family="concrete" data-kind="handler" transform="translate(172.00 186.25)">
+<title>ENTRY.httpHandler (concrete · handler)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="13.0" font-weight="650" text-anchor="middle" dominant-baseline="central">API</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">HTTP · POST /orders</text>
+</g>
+<g class="msn-node" data-name="grpcHandler" data-path="ENTRY.grpcHandler" data-family="concrete" data-kind="handler" transform="translate(172.00 361.25)">
+<title>ENTRY.grpcHandler (concrete · handler)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="13.0" font-weight="650" text-anchor="middle" dominant-baseline="central">RPC</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">gRPC · GetOrder</text>
+</g>
+<g class="msn-node" data-name="socketHandler" data-path="ENTRY.socketHandler" data-family="concrete" data-kind="handler" transform="translate(172.00 536.25)">
+<title>ENTRY.socketHandler (concrete · handler)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="17.0" font-weight="650" text-anchor="middle" dominant-baseline="central">WS</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">WebSocket · Watch</text>
+</g>
+<g class="msn-node" data-name="paymentConsumer" data-path="ENTRY.paymentConsumer" data-family="concrete" data-kind="handler" transform="translate(172.00 711.25)">
+<title>ENTRY.paymentConsumer (concrete · handler)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="13.0" font-weight="650" text-anchor="middle" dominant-baseline="central">EVT</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">Event consumer</text>
+</g>
+<g class="msn-node" data-name="circuit" data-path="CORE.circuit" data-family="concrete" data-kind="service" transform="translate(436.00 448.75)">
+<title>CORE.circuit (concrete · service)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="13.0" font-weight="650" text-anchor="middle" dominant-baseline="central">APP</text>
+</g>
+<g class="msn-node" data-name="sqlAdapter" data-path="EXIT.sqlAdapter" data-family="concrete" data-kind="adapter" transform="translate(700.00 148.75)">
+<title>EXIT.sqlAdapter (concrete · adapter)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="17.0" font-weight="650" text-anchor="middle" dominant-baseline="central">DB</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">SQL database</text>
+</g>
+<g class="msn-node" data-name="cacheAdapter" data-path="EXIT.cacheAdapter" data-family="concrete" data-kind="adapter" transform="translate(700.00 248.75)">
+<title>EXIT.cacheAdapter (concrete · adapter)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="17.0" font-weight="650" text-anchor="middle" dominant-baseline="central">KV</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">Cache</text>
+</g>
+<g class="msn-node" data-name="jobProducer" data-path="EXIT.jobProducer" data-family="concrete" data-kind="adapter" transform="translate(700.00 348.75)">
+<title>EXIT.jobProducer (concrete · adapter)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="13.0" font-weight="650" text-anchor="middle" dominant-baseline="central">JOB</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">Work queue</text>
+</g>
+<g class="msn-node" data-name="taxClient" data-path="EXIT.taxClient" data-family="concrete" data-kind="adapter" transform="translate(700.00 448.75)">
+<title>EXIT.taxClient (concrete · adapter)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="13.0" font-weight="650" text-anchor="middle" dominant-baseline="central">API</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">HTTP client</text>
+</g>
+<g class="msn-node" data-name="stockClient" data-path="EXIT.stockClient" data-family="concrete" data-kind="adapter" transform="translate(700.00 548.75)">
+<title>EXIT.stockClient (concrete · adapter)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="13.0" font-weight="650" text-anchor="middle" dominant-baseline="central">RPC</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">gRPC client</text>
+</g>
+<g class="msn-node" data-name="feedClient" data-path="EXIT.feedClient" data-family="concrete" data-kind="adapter" transform="translate(700.00 648.75)">
+<title>EXIT.feedClient (concrete · adapter)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="17.0" font-weight="650" text-anchor="middle" dominant-baseline="central">WS</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">WebSocket client</text>
+</g>
+<g class="msn-node" data-name="orderPublisher" data-path="EXIT.orderPublisher" data-family="concrete" data-kind="adapter" transform="translate(700.00 748.75)">
+<title>EXIT.orderPublisher (concrete · adapter)</title>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--background, transparent)" stroke="none"/>
+<rect x="-25.0" y="-25.0" width="50.0" height="50.0" rx="2" fill="var(--accent, currentColor)" fill-opacity="0.045" stroke="var(--accent, currentColor)" stroke-width="1.6"/>
+<text x="0" y="0.6" fill="var(--text, currentColor)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="13.0" font-weight="650" text-anchor="middle" dominant-baseline="central">EVT</text>
+<text y="39.0" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="10" font-weight="550" text-anchor="middle">Event publisher</text>
+</g>
+<g class="msn-pin" data-role="generic" data-path="ENTRY.createOrder" data-side="west" data-offset="125"><title>ENTRY.createOrder</title><circle cx="102.00" cy="162.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.toCreateOrder" data-side="east" data-offset="125"><title>ENTRY.toCreateOrder</title><circle cx="242.00" cy="162.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.getOrder" data-side="west" data-offset="375"><title>ENTRY.getOrder</title><circle cx="102.00" cy="350.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.toGetOrder" data-side="east" data-offset="375"><title>ENTRY.toGetOrder</title><circle cx="242.00" cy="350.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.watchOrder" data-side="west" data-offset="625"><title>ENTRY.watchOrder</title><circle cx="102.00" cy="539.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.toWatchOrder" data-side="east" data-offset="625"><title>ENTRY.toWatchOrder</title><circle cx="242.00" cy="539.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.paymentCaptured" data-side="west" data-offset="875"><title>ENTRY.paymentCaptured</title><circle cx="102.00" cy="727.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.toPaymentCaptured" data-side="east" data-offset="875"><title>ENTRY.toPaymentCaptured</title><circle cx="242.00" cy="727.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.httpHandler.receive" data-side="west" data-offset="500"><title>ENTRY.httpHandler.receive</title><circle cx="147.00" cy="186.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.httpHandler.send" data-side="east" data-offset="500"><title>ENTRY.httpHandler.send</title><circle cx="197.00" cy="186.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.grpcHandler.receive" data-side="west" data-offset="500"><title>ENTRY.grpcHandler.receive</title><circle cx="147.00" cy="361.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.grpcHandler.send" data-side="east" data-offset="500"><title>ENTRY.grpcHandler.send</title><circle cx="197.00" cy="361.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.socketHandler.receive" data-side="west" data-offset="500"><title>ENTRY.socketHandler.receive</title><circle cx="147.00" cy="536.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.socketHandler.send" data-side="east" data-offset="500"><title>ENTRY.socketHandler.send</title><circle cx="197.00" cy="536.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.paymentConsumer.receive" data-side="west" data-offset="500"><title>ENTRY.paymentConsumer.receive</title><circle cx="147.00" cy="711.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="ENTRY.paymentConsumer.send" data-side="east" data-offset="500"><title>ENTRY.paymentConsumer.send</title><circle cx="197.00" cy="711.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.createOrder" data-side="west" data-offset="125"><title>CORE.createOrder</title><circle cx="262.00" cy="162.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.getOrder" data-side="west" data-offset="375"><title>CORE.getOrder</title><circle cx="262.00" cy="350.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.watchOrder" data-side="west" data-offset="625"><title>CORE.watchOrder</title><circle cx="262.00" cy="539.25" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.paymentCaptured" data-side="west" data-offset="875"><title>CORE.paymentCaptured</title><circle cx="262.00" cy="727.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.orderStore" data-side="east" data-offset="71"><title>CORE.orderStore</title><circle cx="610.00" cy="121.53" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.orderCache" data-side="east" data-offset="214"><title>CORE.orderCache</title><circle cx="610.00" cy="229.36" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.fulfillmentJobs" data-side="east" data-offset="357"><title>CORE.fulfillmentJobs</title><circle cx="610.00" cy="337.18" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.taxService" data-side="east" data-offset="500"><title>CORE.taxService</title><circle cx="610.00" cy="445.00" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.stockService" data-side="east" data-offset="643"><title>CORE.stockService</title><circle cx="610.00" cy="552.82" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.liveFeed" data-side="east" data-offset="786"><title>CORE.liveFeed</title><circle cx="610.00" cy="660.64" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.orderEvents" data-side="east" data-offset="929"><title>CORE.orderEvents</title><circle cx="610.00" cy="768.47" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.createOrder" data-side="west" data-offset="125"><title>CORE.circuit.createOrder</title><circle cx="411.00" cy="430.00" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.getOrder" data-side="west" data-offset="375"><title>CORE.circuit.getOrder</title><circle cx="411.00" cy="442.50" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.watchOrder" data-side="west" data-offset="625"><title>CORE.circuit.watchOrder</title><circle cx="411.00" cy="455.00" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.paymentCaptured" data-side="west" data-offset="875"><title>CORE.circuit.paymentCaptured</title><circle cx="411.00" cy="467.50" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.orderStore" data-side="east" data-offset="71"><title>CORE.circuit.orderStore</title><circle cx="461.00" cy="427.30" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.orderCache" data-side="east" data-offset="214"><title>CORE.circuit.orderCache</title><circle cx="461.00" cy="434.45" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.fulfillmentJobs" data-side="east" data-offset="357"><title>CORE.circuit.fulfillmentJobs</title><circle cx="461.00" cy="441.60" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.taxService" data-side="east" data-offset="500"><title>CORE.circuit.taxService</title><circle cx="461.00" cy="448.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.stockService" data-side="east" data-offset="643"><title>CORE.circuit.stockService</title><circle cx="461.00" cy="455.90" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.liveFeed" data-side="east" data-offset="786"><title>CORE.circuit.liveFeed</title><circle cx="461.00" cy="463.05" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="CORE.circuit.orderEvents" data-side="east" data-offset="929"><title>CORE.circuit.orderEvents</title><circle cx="461.00" cy="470.20" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.toOrderStore" data-side="west" data-offset="71"><title>EXIT.toOrderStore</title><circle cx="630.00" cy="121.53" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.orderStore" data-side="east" data-offset="71"><title>EXIT.orderStore</title><circle cx="770.00" cy="121.53" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.toOrderCache" data-side="west" data-offset="214"><title>EXIT.toOrderCache</title><circle cx="630.00" cy="229.36" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.orderCache" data-side="east" data-offset="214"><title>EXIT.orderCache</title><circle cx="770.00" cy="229.36" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.toFulfillmentJobs" data-side="west" data-offset="357"><title>EXIT.toFulfillmentJobs</title><circle cx="630.00" cy="337.18" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.fulfillmentJobs" data-side="east" data-offset="357"><title>EXIT.fulfillmentJobs</title><circle cx="770.00" cy="337.18" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.toTaxService" data-side="west" data-offset="500"><title>EXIT.toTaxService</title><circle cx="630.00" cy="445.00" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.taxService" data-side="east" data-offset="500"><title>EXIT.taxService</title><circle cx="770.00" cy="445.00" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.toStockService" data-side="west" data-offset="643"><title>EXIT.toStockService</title><circle cx="630.00" cy="552.82" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.stockService" data-side="east" data-offset="643"><title>EXIT.stockService</title><circle cx="770.00" cy="552.82" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.toLiveFeed" data-side="west" data-offset="786"><title>EXIT.toLiveFeed</title><circle cx="630.00" cy="660.64" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.liveFeed" data-side="east" data-offset="786"><title>EXIT.liveFeed</title><circle cx="770.00" cy="660.64" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.toOrderEvents" data-side="west" data-offset="929"><title>EXIT.toOrderEvents</title><circle cx="630.00" cy="768.47" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.orderEvents" data-side="east" data-offset="929"><title>EXIT.orderEvents</title><circle cx="770.00" cy="768.47" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.sqlAdapter.receive" data-side="west" data-offset="500"><title>EXIT.sqlAdapter.receive</title><circle cx="675.00" cy="148.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.sqlAdapter.send" data-side="east" data-offset="500"><title>EXIT.sqlAdapter.send</title><circle cx="725.00" cy="148.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.cacheAdapter.receive" data-side="west" data-offset="500"><title>EXIT.cacheAdapter.receive</title><circle cx="675.00" cy="248.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.cacheAdapter.send" data-side="east" data-offset="500"><title>EXIT.cacheAdapter.send</title><circle cx="725.00" cy="248.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.jobProducer.receive" data-side="west" data-offset="500"><title>EXIT.jobProducer.receive</title><circle cx="675.00" cy="348.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.jobProducer.send" data-side="east" data-offset="500"><title>EXIT.jobProducer.send</title><circle cx="725.00" cy="348.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.taxClient.receive" data-side="west" data-offset="500"><title>EXIT.taxClient.receive</title><circle cx="675.00" cy="448.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.taxClient.send" data-side="east" data-offset="500"><title>EXIT.taxClient.send</title><circle cx="725.00" cy="448.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.stockClient.receive" data-side="west" data-offset="500"><title>EXIT.stockClient.receive</title><circle cx="675.00" cy="548.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.stockClient.send" data-side="east" data-offset="500"><title>EXIT.stockClient.send</title><circle cx="725.00" cy="548.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.feedClient.receive" data-side="west" data-offset="500"><title>EXIT.feedClient.receive</title><circle cx="675.00" cy="648.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.feedClient.send" data-side="east" data-offset="500"><title>EXIT.feedClient.send</title><circle cx="725.00" cy="648.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.orderPublisher.receive" data-side="west" data-offset="500"><title>EXIT.orderPublisher.receive</title><circle cx="675.00" cy="748.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-role="generic" data-path="EXIT.orderPublisher.send" data-side="east" data-offset="500"><title>EXIT.orderPublisher.send</title><circle cx="725.00" cy="748.75" r="5.00" fill="var(--background, transparent)" stroke="var(--accent, currentColor)" stroke-width="2"/></g><g class="msn-pin" data-name="createOrder" data-path="createOrder" data-family="pin" data-role="input">
+<title>createOrder (input IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 13.00 162.25 L 34.75 162.25"/>
+<polygon fill="var(--accent, currentColor)" points="40.00,162.25 31.93,165.88 34.19,162.25 31.93,158.62"/>
+<circle cx="52.00" cy="162.25" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="52.00" y="162.55" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="52.00" y="184.75" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">createOrder</text>
+</g>
+<g class="msn-pin" data-name="getOrder" data-path="getOrder" data-family="pin" data-role="input">
+<title>getOrder (input IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 13.00 350.75 L 34.75 350.75"/>
+<polygon fill="var(--accent, currentColor)" points="40.00,350.75 31.93,354.38 34.19,350.75 31.93,347.12"/>
+<circle cx="52.00" cy="350.75" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="52.00" y="351.05" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="52.00" y="373.25" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">getOrder</text>
+</g>
+<g class="msn-pin" data-name="watchOrder" data-path="watchOrder" data-family="pin" data-role="input">
+<title>watchOrder (input IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 13.00 539.25 L 34.75 539.25"/>
+<polygon fill="var(--accent, currentColor)" points="40.00,539.25 31.93,542.88 34.19,539.25 31.93,535.62"/>
+<circle cx="52.00" cy="539.25" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="52.00" y="539.55" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="52.00" y="561.75" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">watchOrder</text>
+</g>
+<g class="msn-pin" data-name="paymentCaptured" data-path="paymentCaptured" data-family="pin" data-role="input">
+<title>paymentCaptured (input IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 13.00 727.75 L 34.75 727.75"/>
+<polygon fill="var(--accent, currentColor)" points="40.00,727.75 31.93,731.38 34.19,727.75 31.93,724.12"/>
+<circle cx="52.00" cy="727.75" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="52.00" y="728.05" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="52.00" y="750.25" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">paymentCaptured</text>
+</g>
+<g class="msn-pin" data-name="orderStore" data-path="orderStore" data-family="pin" data-role="output">
+<title>orderStore (output IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 832.00 121.53 L 853.75 121.53"/>
+<polygon fill="var(--accent, currentColor)" points="859.00,121.53 850.92,125.17 853.19,121.53 850.92,117.90"/>
+<circle cx="820.00" cy="121.53" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="820.00" y="121.83" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="820.00" y="144.03" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">orderStore</text>
+</g>
+<g class="msn-pin" data-name="orderCache" data-path="orderCache" data-family="pin" data-role="output">
+<title>orderCache (output IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 832.00 229.36 L 853.75 229.36"/>
+<polygon fill="var(--accent, currentColor)" points="859.00,229.36 850.92,232.99 853.19,229.36 850.92,225.72"/>
+<circle cx="820.00" cy="229.36" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="820.00" y="229.66" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="820.00" y="251.86" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">orderCache</text>
+</g>
+<g class="msn-pin" data-name="fulfillmentJobs" data-path="fulfillmentJobs" data-family="pin" data-role="output">
+<title>fulfillmentJobs (output IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 832.00 337.18 L 853.75 337.18"/>
+<polygon fill="var(--accent, currentColor)" points="859.00,337.18 850.92,340.81 853.19,337.18 850.92,333.54"/>
+<circle cx="820.00" cy="337.18" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="820.00" y="337.48" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="820.00" y="359.68" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">fulfillmentJobs</text>
+</g>
+<g class="msn-pin" data-name="taxService" data-path="taxService" data-family="pin" data-role="output">
+<title>taxService (output IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 832.00 445.00 L 853.75 445.00"/>
+<polygon fill="var(--accent, currentColor)" points="859.00,445.00 850.92,448.63 853.19,445.00 850.92,441.37"/>
+<circle cx="820.00" cy="445.00" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="820.00" y="445.30" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="820.00" y="467.50" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">taxService</text>
+</g>
+<g class="msn-pin" data-name="stockService" data-path="stockService" data-family="pin" data-role="output">
+<title>stockService (output IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 832.00 552.82 L 853.75 552.82"/>
+<polygon fill="var(--accent, currentColor)" points="859.00,552.82 850.92,556.46 853.19,552.82 850.92,549.19"/>
+<circle cx="820.00" cy="552.82" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="820.00" y="553.12" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="820.00" y="575.32" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">stockService</text>
+</g>
+<g class="msn-pin" data-name="liveFeed" data-path="liveFeed" data-family="pin" data-role="output">
+<title>liveFeed (output IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 832.00 660.64 L 853.75 660.64"/>
+<polygon fill="var(--accent, currentColor)" points="859.00,660.64 850.92,664.28 853.19,660.64 850.92,657.01"/>
+<circle cx="820.00" cy="660.64" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="820.00" y="660.94" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="820.00" y="683.14" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">liveFeed</text>
+</g>
+<g class="msn-pin" data-name="orderEvents" data-path="orderEvents" data-family="pin" data-role="output">
+<title>orderEvents (output IO pin)</title>
+<path fill="none" stroke="var(--accent, currentColor)" stroke-width="1.90" d="M 832.00 768.47 L 853.75 768.47"/>
+<polygon fill="var(--accent, currentColor)" points="859.00,768.47 850.92,772.10 853.19,768.47 850.92,764.83"/>
+<circle cx="820.00" cy="768.47" r="11.00" fill="var(--accent, currentColor)" stroke="var(--accent, currentColor)" stroke-width="1.3"/>
+<text x="820.00" y="768.77" fill="var(--background, transparent)" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9.2" font-weight="750" letter-spacing="-0.03em" text-anchor="middle" dominant-baseline="central">IO</text>
+<text x="820.00" y="790.97" fill="var(--muted, currentColor)" stroke="var(--background, transparent)" stroke-width="3" paint-order="stroke" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="9" font-weight="550" text-anchor="middle">orderEvents</text>
+</g>
+<g class="msn-grid-header" data-name="orders">
+<text x="436.00" y="43.50" fill="var(--accent, currentColor)" stroke="var(--background, transparent)" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="12.5" font-weight="650" letter-spacing="0.06em" text-anchor="middle">SHIP · ORDERS</text>
+</g>
+<g class="msn-grid-header" data-name="ENTRY">
+<text x="172.00" y="89.50" fill="var(--accent, currentColor)" stroke="var(--background, transparent)" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="11.0" font-weight="650" letter-spacing="0.06em" text-anchor="middle">ENTRY · 1×4</text>
+</g>
+<g class="msn-grid-header" data-name="CORE">
+<text x="436.00" y="89.50" fill="var(--accent, currentColor)" stroke="var(--background, transparent)" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="11.0" font-weight="650" letter-spacing="0.06em" text-anchor="middle">CORE · 3×7</text>
+</g>
+<g class="msn-grid-header" data-name="EXIT">
+<text x="700.00" y="89.50" fill="var(--accent, currentColor)" stroke="var(--background, transparent)" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" font-family="ui-monospace, 'SFMono-Regular', monospace" font-size="11.0" font-weight="650" letter-spacing="0.06em" text-anchor="middle">EXIT · 1×7</text>
+</g>
+</svg>
